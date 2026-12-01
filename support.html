@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Support / 技术支持 — Tennis Coach AI</title>
+  <style>
+    :root {
+      --bg: #f6f8f7;
+      --card: #ffffff;
+      --text: #18211c;
+      --muted: #5b6861;
+      --brand: #1b8a5a;
+      --brand-soft: #e8f5ee;
+      --border: #dfe6e2;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #101613;
+        --card: #17201b;
+        --text: #eef3f0;
+        --muted: #9eb0a6;
+        --brand: #39b87e;
+        --brand-soft: #173326;
+        --border: #26342c;
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "PingFang SC", "Helvetica Neue", sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+    }
+    .container {
+      max-width: 820px;
+      margin: 0 auto;
+      padding: 40px 20px 64px;
+    }
+    header { margin-bottom: 24px; }
+    .badge {
+      display: inline-block;
+      padding: 4px 10px;
+      border-radius: 999px;
+      background: var(--brand-soft);
+      color: var(--brand);
+      font-size: 12px;
+      font-weight: 600;
+      margin-bottom: 10px;
+    }
+    h1 {
+      margin: 0 0 8px;
+      font-size: 28px;
+      line-height: 1.25;
+    }
+    .meta {
+      color: var(--muted);
+      font-size: 14px;
+    }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 24px;
+      margin-bottom: 16px;
+    }
+    h2 {
+      margin: 0 0 12px;
+      font-size: 18px;
+      color: var(--brand);
+    }
+    .faq-item {
+      padding: 12px 0;
+      border-top: 1px solid var(--border);
+    }
+    .faq-item:first-of-type {
+      border-top: none;
+      padding-top: 0;
+    }
+    .q {
+      font-weight: 600;
+      font-size: 15px;
+      margin-bottom: 4px;
+    }
+    .a {
+      margin: 0 0 4px;
+      font-size: 14px;
+    }
+    .en {
+      color: var(--muted);
+      font-size: 13px;
+      margin: 0;
+    }
+    .btn {
+      display: inline-block;
+      margin-top: 8px;
+      padding: 10px 16px;
+      border-radius: 10px;
+      background: var(--brand);
+      color: #ffffff;
+      font-size: 14px;
+      font-weight: 600;
+      text-decoration: none;
+    }
+    nav {
+      margin-top: 28px;
+      display: flex;
+      gap: 16px;
+      flex-wrap: wrap;
+      font-size: 14px;
+    }
+    nav a {
+      color: var(--brand);
+      text-decoration: none;
+      font-weight: 500;
+    }
+    nav a:hover { text-decoration: underline; }
+  </style>
+</head>
+<body>
+  <main class="container">
+    <header>
+      <span class="badge">Tennis Coach AI v3.0.0 · Support</span>
+      <h1>技术支持与常见问题 / Support &amp; FAQ</h1>
+      <div class="meta">适用于 macOS 14.0 (Sonoma) 及以上版本（Apple Silicon &amp; Intel）</div>
+    </header>
+
+    <section class="card">
+      <h2>联系技术支持 / Contact Support</h2>
+      <!-- 上传 GitHub Pages 前，请将下面的邮箱替换为你的真实联系邮箱 -->
+      <p class="a">使用过程中如遇到闪退、视频识别异常或功能建议，欢迎发送邮件至 <strong>support@tenniscoachai.app</strong>（请尽量附上 macOS 版本与问题截图，我们通常会在 1–2 个工作日内回复）。</p>
+      <p class="en">If you encounter crashes, video-analysis issues, or have feature feedback, please email support@tenniscoachai.app with your macOS version and screenshots. We typically reply within 1–2 business days.</p>
+      <a class="btn" href="mailto:support@tenniscoachai.app?subject=Tennis%20Coach%20AI%20v3.0.0%20Support">发送邮件 / Send Email</a>
+    </section>
+
+    <section class="card">
+      <h2>常见问题 / Frequently Asked Questions</h2>
+
+      <div class="faq-item">
+        <div class="q">1. 不联网、不填 API Key 可以正常使用吗？ / Can I use the app offline without an API key?</div>
+        <p class="a">可以。应用默认使用 macOS 内置的 Apple Vision 离线骨骼识别引擎，无需登录、无需联网、无需配置任何 API Key，即可完成动作诊断、慢放逐帧、双视频对比、训练课表与 PDF 导出。</p>
+        <p class="en">Yes. By default, the app runs 100% offline using Apple Vision on your Mac—no login, network connection, or API key is required for pose analysis, slow-motion playback, side-by-side comparison, training plans, or PDF export.</p>
+      </div>
+
+      <div class="faq-item">
+        <div class="q">2. 如何开启或关闭云端 AI 分析？ / How do I enable or revoke Cloud AI consent?</div>
+        <p class="a">前往「模型设置 → 隐私与合规」，可随时开启或关闭「允许将动作关键帧发送至所选云端 AI 服务商」，或切换回「本地骨骼引擎」。</p>
+        <p class="en">Go to Settings → Privacy &amp; Compliance to toggle Cloud AI data transmission at any time, or switch back to the local offline engine.</p>
+      </div>
+
+      <div class="faq-item">
+        <div class="q">3. 移动或重命名原视频后无法播放怎么办？ / Why can't a previously analyzed video play after moving it?</div>
+        <p class="a">由于 macOS App Sandbox 沙盒安全机制，应用通过系统安全书签访问你主动选择的视频文件。如果原文件被移动或删除，只需在分析页重新选择该视频即可。</p>
+        <p class="en">Under macOS App Sandbox rules, the app accesses user-selected videos via security-scoped bookmarks. If a source file was moved or deleted, simply re-select the video in the Analyze tab.</p>
+      </div>
+
+      <div class="faq-item">
+        <div class="q">4. 1.0–5.0 动作参考等级是 USTA 官方 NTRP 吗？ / Is the 1.0–5.0 rating an official USTA NTRP rating?</div>
+        <p class="a">不是。该数值仅基于视频动作观察用于日常练习追踪与对比参考，不代表 USTA 官方 NTRP 比赛评级。</p>
+        <p class="en">No. It is a video-observation reference score for personal training tracking and is not an official USTA NTRP match rating.</p>
+      </div>
+
+      <div class="faq-item">
+        <div class="q">5. 如何导出或分享训练报告？ / How do I export training reports?</div>
+        <p class="a">在「成长档案」或「分析报告」页面点击「导出 PDF 报告」，即可保存带有关键帧截图、动作指标与训练建议的多页 PDF。</p>
+        <p class="en">Click Export PDF Report in either the Dashboard or Report view to save a multi-page PDF containing keyframe captures, metrics, and training drills.</p>
+      </div>
+    </section>
+
+    <nav>
+      <a href="./index.html">← 返回首页 / Home</a>
+      <a href="./privacy.html">隐私政策 / Privacy Policy →</a>
+    </nav>
+  </main>
+</body>
+</html>

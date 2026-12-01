@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Tennis Coach AI — macOS 网球动作分析助手</title>
+  <style>
+    :root {
+      --bg: #f6f8f7;
+      --card: #ffffff;
+      --text: #18211c;
+      --muted: #5b6861;
+      --brand: #1b8a5a;
+      --brand-soft: #e8f5ee;
+      --border: #dfe6e2;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #101613;
+        --card: #17201b;
+        --text: #eef3f0;
+        --muted: #9eb0a6;
+        --brand: #39b87e;
+        --brand-soft: #173326;
+        --border: #26342c;
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "PingFang SC", "Helvetica Neue", sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+    }
+    .container {
+      max-width: 760px;
+      margin: 0 auto;
+      padding: 56px 20px;
+    }
+    .badge {
+      display: inline-block;
+      padding: 4px 10px;
+      border-radius: 999px;
+      background: var(--brand-soft);
+      color: var(--brand);
+      font-size: 12px;
+      font-weight: 600;
+      margin-bottom: 12px;
+    }
+    h1 {
+      margin: 0 0 10px;
+      font-size: 32px;
+      line-height: 1.2;
+    }
+    p.lead {
+      margin: 0 0 28px;
+      color: var(--muted);
+      font-size: 16px;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 16px;
+    }
+    a.card {
+      display: block;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 22px;
+      text-decoration: none;
+      color: inherit;
+      transition: border-color 0.15s ease;
+    }
+    a.card:hover {
+      border-color: var(--brand);
+    }
+    .card h2 {
+      margin: 0 0 6px;
+      font-size: 18px;
+      color: var(--brand);
+    }
+    .card p {
+      margin: 0;
+      font-size: 14px;
+      color: var(--muted);
+    }
+  </style>
+</head>
+<body>
+  <main class="container">
+    <span class="badge">macOS 14.0+ · App Sandbox</span>
+    <h1>Tennis Coach AI</h1>
+    <p class="lead">基于 Apple Vision 本地骨骼识别与 AI 视觉诊断的 macOS 网球动作分析、对比与训练复测工具。</p>
+    <div class="grid">
+      <a class="card" href="./privacy.html">
+        <h2>隐私政策 / Privacy Policy →</h2>
+        <p>了解本地沙盒存储、Keychain 密钥保护及可选云端 AI 的数据说明。</p>
+      </a>
+      <a class="card" href="./support.html">
+        <h2>技术支持 / Support →</h2>
+        <p>查看常见问题解答（FAQ）与开发者联系邮箱。</p>
+      </a>
+    </div>
+  </main>
+</body>
+</html>
